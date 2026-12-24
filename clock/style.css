@@ -1,0 +1,46 @@
+.stMainBlockContainer{max-width:1560px!important;padding:3.7rem clamp(1.1rem,3.6vw,4.3rem) 3rem!important}
+[data-testid="stHeader"]{background:transparent;height:2.75rem}
+[data-testid="stSidebar"] [data-testid="stSidebarContent"]{background:#101e35}
+[data-testid="stSidebarUserContent"]{padding:0 0 1rem}
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"]{gap:.32rem}
+[data-testid="stSidebar"] button[kind]{border:0!important;justify-content:flex-start;padding:.78rem .9rem;border-radius:9px;box-shadow:none!important}
+[data-testid="stSidebar"] button[kind] p{font-weight:500;font-size:.93rem;line-height:1.35}
+[data-testid="stSidebar"] button[kind] span{margin-right:.38rem}
+[data-testid="stSidebar"] button[kind=secondary]{background:transparent;color:#b7c7dc}
+[data-testid="stSidebar"] button[kind=primary]{background:#173e49;color:#79ecd4;box-shadow:inset 3px 0 #46d9bf!important}
+[data-testid="stSidebar"] button[kind]:hover{background:#223952;color:#fff}
+.brand{display:flex;align-items:center;gap:10px;font-size:1.45rem;color:#f3f7ff;font-weight:720;letter-spacing:-.065rem;margin:0 0 1.5rem .4rem}
+.brand span{color:#67dfca}
+.navlabel,.eyebrow{font-size:.675rem;letter-spacing:.15em;font-weight:730;text-transform:uppercase}
+.navlabel{margin:1.4rem .8rem .45rem;color:#849bb9}
+.eyebrow{color:#08796f;margin-bottom:.55rem}
+.source{border-top:1px solid #2c3b54;margin:2.4rem .65rem 0;padding-top:1.25rem;color:#98afca;font-size:.8rem;line-height:1.8}
+.source b{font-size:.86rem;color:#e4eefb}
+.dot{display:inline-block;width:7px;height:7px;background:#53dcb6;border-radius:10px;margin-right:8px}
+.head{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;margin:0 0 1rem}
+.head h1{font-size:clamp(1.85rem,2.6vw,2.6rem);line-height:1.12;letter-spacing:-.047em;padding:0 0 .45rem;font-weight:720}
+.muted,.kpi small,.sub{color:#5c6d84;font-size:.86rem;line-height:1.45}
+.head .muted{font-size:.96rem}
+.pill{border:1px solid #d4e2e6;background:#fff;border-radius:2rem;padding:.45rem .9rem;font-size:.78rem;font-weight:600;color:#36526b}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-bottom:.45rem}
+.kpi,[data-testid="stMain"] [data-testid="stVerticalBlockBorderWrapper"]{box-shadow:0 3px 8px #15355004}
+.kpi{background:#fff;padding:1.15rem 1.25rem;border-radius:14px;border:1px solid #dfe5ed;position:relative}
+.kpi .label{color:#4c6078;font-size:.85rem;font-weight:550;display:flex;align-items:center;justify-content:space-between;gap:.35rem}
+.kpi .num{font-weight:680;letter-spacing:-.045em;font-size:clamp(1.55rem,2.25vw,2.15rem);line-height:1.2;margin:.35rem 0;font-variant-numeric:tabular-nums}
+.kpi small{font-size:.78rem}
+.glyph{display:grid;place-items:center;width:29px;height:29px;border-radius:9px;flex:none}
+.panel{font-size:1.07rem;font-weight:670;letter-spacing:-.025em;color:#192c46}
+.sub{margin-top:3px;font-size:.81rem}
+.note{padding:1rem 1.2rem;background:#e5f5f1;border-radius:10px;color:#18564e;font-size:.91rem;line-height:1.6}
+.note b{color:#134640}
+.legendrow{display:flex;align-items:center;justify-content:space-between;gap:.4rem;font-size:.86rem;margin:.45rem .3rem 0;padding-top:.48rem;border-top:1px solid #edf0f4}
+.legendrow span{color:#53657c}
+.legendrow b{color:#253b54}
+[data-testid="stMain"] [data-testid="stVerticalBlockBorderWrapper"]{border-radius:15px}
+[data-testid="stMain"] [data-testid="stVerticalBlock"][style*="border: 1px"]{background:white}
+[data-testid="stMain"] [class*="st-key-panel"]{background:white;border-radius:14px}
+[data-testid="stMain"] [data-testid="stCaptionContainer"] p{font-size:.82rem;color:#596a80}
+@media(max-width:1100px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.head .pill{display:none}}
+@media(max-width:600px){.kpi{padding:.8rem}.kpis{gap:.6rem}.glyph{display:none}.kpi small{font-size:.71rem}.kpi .label{font-size:.77rem}.head{margin-bottom:.2rem}.head h1{font-size:1.8rem}}
+[data-testid="stMain"] [data-testid="stCaptionContainer"],[data-testid="stMain"] [data-testid="stCaptionContainer"] p,[data-testid="stMain"] .stCaption p{color:#53657a!important;opacity:1!important}
+.kpi .num{overflow-wrap:anywhere}

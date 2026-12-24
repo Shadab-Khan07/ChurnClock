@@ -1,0 +1,9 @@
+customer_id,payment_plan_days,actual_amount_paid,is_auto_renew,tenure_days,monthly_usd
+SUB-101,30,149,1,0,15
+SUB-102,30,149,0,0,12
+SUB-103,7,0,0,2,9
+SUB-104,30,99,1,45,17
+SUB-105,30,0,1,15,10
+SUB-106,31,149,1,180,12
+SUB-107,0,149,1,25,16
+SUB-108,30,149,0,90,14
